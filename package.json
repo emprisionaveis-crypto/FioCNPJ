@@ -1,0 +1,13 @@
+{
+  "name": "fiocnpj",
+  "version": "0.1.0",
+  "description": "Identifica em qual etapa de um cadastro o CNPJ perdeu letras ou zeros e mostra quando dois registros passaram a ter o mesmo valor.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "exports": { ".": { "types": "./src/index.d.ts", "import": "./src/index.js" } },
+  "bin": { "fiocnpj": "./bin/fiocnpj.js" },
+  "files": ["src", "bin", "docs", "examples", "README.md", "CONTRIBUTING.md", "LICENSE"],
+  "keywords": ["cnpj", "cnpj-alfanumerico", "brasil", "testes", "erp"],
+  "scripts": { "test": "node --test tests/cnpj.test.js tests/trace.test.js", "demo": "node bin/fiocnpj.js demo" }
+}

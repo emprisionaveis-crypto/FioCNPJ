@@ -1,0 +1,16 @@
+{
+  "initial": [
+    {"id": "alfa-a", "cnpj": "12.ABC.345/01DE-35"},
+    {"id": "alfa-b", "cnpj": "12.AMC.345/01DE-35"}
+  ],
+  "steps": [
+    {"name": "formulário", "rows": [
+      {"id": "alfa-a", "cnpj": "12ABC34501DE35"},
+      {"id": "alfa-b", "cnpj": "12AMC34501DE35"}
+    ]},
+    {"name": "edição", "rows": [
+      {"id": "alfa-a", "cnpj": "123450135"},
+      {"id": "alfa-b", "cnpj": "123450135"}
+    ]}
+  ]
+}
